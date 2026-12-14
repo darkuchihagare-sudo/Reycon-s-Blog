@@ -155,12 +155,9 @@ hr {
   flex: none;
   width: 48px;
   height: 48px;
-  background: #24324f;
   border: 1px solid #8a846f;
-  color: #fff;
-  font-size: 28px;
-  line-height: 48px;
-  text-align: center;
+  background: #24324f url("blogpfp1.0.jpg") center/cover no-repeat;
+  font-size: 0; /* hides the letter "R" */
 }
 
 .post-main {
