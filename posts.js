@@ -24,6 +24,15 @@
 var POSTS = [
 
   {
+    id: "cyberpunk-essay-1",
+    date: "2026-12-14 19:48",
+    title: "Cyberpunk essay (part 1)",
+    text: `In any society, a mass will form whose only preoccupation will be its improper maintenance and management. Most revolutions and protests are led by it for this exact reason. Assuming the existence of a fundamental purpose for humanity and life, then by intuition alone, I believe such problem to be superficial, far above what I deem to be primary.
+
+The vast majority of jobs exist solely to maintain the expectations and desires of this mass. For most, these desires are not intrinsic to them, but have been implanted by society, the government, or private companies. Unable to see the superficiality and triviality of these wants, the mass remains stuck in a self-referential maintenance loop. Once AI and robotics render these roles obsolete, the only professions and fields that will survive are those that contribute to human progress, either directly through advancement, or indirectly by maintaining its infrastructure.`
+  },
+
+  {
     id: "welcome",
     date: "2026-12-14 19:35",
     title: "Welcome",
@@ -35,12 +44,5 @@ This is where I will keep my writings and philosophical essays. Some will be lon
 
 Under every post there is a **Responses** link. Anyone with a free GitHub account can reply there.`
   }
-{
-    id: "CyberpunkEssay"
-    date: "2026-12-14 19:48",
-    title: "Cyberpunk essay (part 1)",
-    text: `In any society, a mass will form whose only preoccupation will be its improper maintenance and management. Most revolutions and protests are led by it for this exact reason. Assuming the existence of a fundamental purpose for humanity and life, then by intuition alone, I believe such problem to be superficial, far above what I deem to be primary.
-       The vast majority of jobs exist solely to maintain the expectations and desires of this mass. For most, these desires are not intrinsic to them, but have been implanted by society, the government, or private companies. Unable to see the superficiality and triviality of these wants, the mass remains stuck in a self-referential maintenance loop. Once AI and robotics render these roles obsolete, the only professions and fields that will survive are those that contribute to human progress, either directly through advancement, or indirectly by maintaining its infrastructure.`
-  }
-   
+
 ];
