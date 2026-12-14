@@ -40,8 +40,6 @@ The vast majority of jobs exist solely to maintain the expectations and desires 
 
 This is where I will keep my writings and philosophical essays. Some will be long, some will be a single thought.
 
-> Replace this first post with your own words, or delete the whole block.
-
 Under every post there is a **Responses** link. Anyone with a free GitHub account can reply there.`
   }
 
