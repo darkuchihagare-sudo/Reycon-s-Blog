@@ -36,7 +36,7 @@ This is where I will keep my writings and philosophical essays. Some will be lon
 Under every post there is a **Responses** link. Anyone with a free GitHub account can reply there.`
   }
 {
-    id: "CyberpunkEssay,
+    id: "CyberpunkEssay"
     date: "2026-12-14 19:48",
     title: "Cyberpunk essay (part 1)",
     text: `In any society, a mass will form whose only preoccupation will be its improper maintenance and management. Most revolutions and protests are led by it for this exact reason. Assuming the existence of a fundamental purpose for humanity and life, then by intuition alone, I believe such problem to be superficial, far above what I deem to be primary.
